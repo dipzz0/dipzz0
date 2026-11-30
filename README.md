@@ -118,8 +118,8 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
 ### 🌐 Explore More & Connect
 
 <p align="center">
-  <a href="https://dipzzportfolio.lovable.app" title="Visit Dipzz Portfolio">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-dipzzportfolio.lovable.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+  <a href="https://dipzz.lovable.app/" title="Visit Dipzz Portfolio">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-dipzz.lovable.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
   </a>&nbsp;&nbsp;
   <a href="https://github.com/dipzz0" title="Visit Dipzz GitHub Profile">
     <img src="https://img.shields.io/badge/GitHub-@dipzz0-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
