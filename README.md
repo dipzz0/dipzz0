@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.gif" alt="Dipzz.Github Animated Banner" width="760" />
+  <img src="./assets/banner.webp" alt="Dipzz.Github Animated Banner" width="100%" />
 </p>
 
 <h1 align="center">Dipzz.Github</h1>
@@ -10,22 +10,22 @@
 
 ---
 
-### ðŸ‘‹ Hii, I am Dipesh , but you can call me Dipzz
+### Ã°Å¸â€˜â€¹ Hii, I am Dipesh , but you can call me Dipzz
 
 I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI/UX Designer** who loves blending clean engineering with intelligent systems to craft fast, human-centered web apps and real-time computer vision experiences.
 
-- âš¡ **AI Full-Stack & Web Development:** Building modern, responsive apps using **React 19**, **TanStack Start/Router**, **TypeScript**, **Tailwind CSS**, and **Supabase**.
-- ðŸ‘ï¸ **Computer Vision & Deep Learning:** Creating real-time object detection, tracking, face recognition, and hand-gesture 3D experiences with **YOLOv8**, **MediaPipe**, **OpenCV**, **RetinaFace**, **ONNX Runtime Web**, and **WebGPU**.
-- ðŸ¤– **Generative AI & Cloud TPU:** Experimenting with **Gemini** & **Gemma 4** models on **Google Cloud TPU / Colab** and voice-assisted AI workflows.
-- ðŸŽ¨ **UI/UX, Frontend & AI Vibe Coding:** Turning ideas into handcrafted, interactive digital products with an eye for motion, clarity, and detail.
-- ðŸ“Š **AI Data & Research Analyst:** Exploring data-driven insights and emerging AI tooling to build practical real-world solutions.
+- Ã¢Å¡Â¡ **AI Full-Stack & Web Development:** Building modern, responsive apps using **React 19**, **TanStack Start/Router**, **TypeScript**, **Tailwind CSS**, and **Supabase**.
+- Ã°Å¸â€˜ÂÃ¯Â¸Â **Computer Vision & Deep Learning:** Creating real-time object detection, tracking, face recognition, and hand-gesture 3D experiences with **YOLOv8**, **MediaPipe**, **OpenCV**, **RetinaFace**, **ONNX Runtime Web**, and **WebGPU**.
+- Ã°Å¸Â¤â€“ **Generative AI & Cloud TPU:** Experimenting with **Gemini** & **Gemma 4** models on **Google Cloud TPU / Colab** and voice-assisted AI workflows.
+- Ã°Å¸Å½Â¨ **UI/UX, Frontend & AI Vibe Coding:** Turning ideas into handcrafted, interactive digital products with an eye for motion, clarity, and detail.
+- Ã°Å¸â€œÅ  **AI Data & Research Analyst:** Exploring data-driven insights and emerging AI tooling to build practical real-world solutions.
 
 ---
 
-### ðŸ› ï¸ Tech Stack & Tools
+### Ã°Å¸â€ºÂ Ã¯Â¸Â Tech Stack & Tools
 
 <p align="center">
-  <strong>âš¡ Languages &amp; Web Stack</strong>
+  <strong>Ã¢Å¡Â¡ Languages &amp; Web Stack</strong>
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@ I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI
 <br />
 
 <p align="center">
-  <strong>ðŸ§  AI, Computer Vision &amp; Developer Tools</strong>
+  <strong>Ã°Å¸Â§Â  AI, Computer Vision &amp; Developer Tools</strong>
 </p>
 
 <p align="center">
@@ -67,8 +67,8 @@ I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI
 
 ---
 
-### ðŸš€ Featured Projects
-> ðŸ’¡ *Click any project card below to jump straight to its GitHub repository.*
+### Ã°Å¸Å¡â‚¬ Featured Projects
+> Ã°Å¸â€™Â¡ *Click any project card below to jump straight to its GitHub repository.*
 
 <p align="center">
   <a href="https://github.com/dipzz0/Rekor-OS" title="Open Rekor-OS repository">
@@ -107,7 +107,7 @@ I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI
 </p>
 
 <p align="center">
-  <strong>ðŸ”¬ Computer Vision Labs</strong>
+  <strong>Ã°Å¸â€Â¬ Computer Vision Labs</strong>
 </p>
 
 <p align="center">
@@ -124,11 +124,11 @@ I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI
 
 ---
 
-### ðŸŒ Explore More & Connect
+### Ã°Å¸Å’Â Explore More & Connect
 
 <p align="center">
   <a href="https://dipzzportfolio.lovable.app" title="Visit Dipzz Portfolio">
-    <img src="https://img.shields.io/badge/ðŸŒ_Portfolio-dipzzportfolio.lovable.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Ã°Å¸Å’Â_Portfolio-dipzzportfolio.lovable.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
   </a>&nbsp;&nbsp;
   <a href="https://github.com/dipzz0" title="Visit Dipzz GitHub Profile">
     <img src="https://img.shields.io/badge/GitHub-@dipzz0-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
