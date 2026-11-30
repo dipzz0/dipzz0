@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="./assets/banner.gif" alt="Dipzz.Github Animated Banner" width="100%" />
-</p>
+
+
+https://github.com/user-attachments/assets/9e0825ab-191c-42e8-aa69-5c4844492744
+
 
 <h1 align="center">Dipzz.Github</h1>
 
