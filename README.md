@@ -5,7 +5,7 @@
 <h1 align="center">Dipzz.Github</h1>
 
 <p align="center">
-  <img src="./assets/subtitle.svg" alt="while (passion) { build(); innovate(); }" width="100%" />
+  <img src="./assets/subtitle.svg" alt="AI/ML Software Engineer | Generative AI | Computer Vision" width="100%" />
 </p>
 
 ---

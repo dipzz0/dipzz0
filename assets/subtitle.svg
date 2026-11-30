@@ -6,6 +6,6 @@
       <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <text x="380" y="22" text-anchor="middle" fill="#7D8590" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="600" letter-spacing="0.8">while (passion) { build(); innovate(); }  // AI Full-Stack · Computer Vision · UI/UX</text>
+  <text x="380" y="22" text-anchor="middle" fill="#7D8590" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.4">AI/ML Software Engineer  |  Generative AI  |  Computer Vision</text>
   <rect x="80" y="36" width="600" height="1.5" fill="url(#lineGrad)"/>
 </svg>
