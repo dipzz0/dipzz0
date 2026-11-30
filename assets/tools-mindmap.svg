@@ -1,80 +1,80 @@
 <svg width='960' height='540' viewBox='0 0 960 540' fill='none' xmlns='http://www.w3.org/2000/svg'>
-  <path d='M 402 270 C 380 270, 380 92, 358 92' stroke='#F0883E' stroke-width='2.6' stroke-opacity='0.78' stroke-linecap='round' fill='none'/>
-  <path d='M 244 92 C 221 92, 221 64, 198 64' stroke='#F0883E' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='27' y1='74' x2='198' y2='74' stroke='#F0883E' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='198' cy='64' r='3.5' fill='#0D1117' stroke='#F0883E' stroke-width='1.8'/>
-  <text x='188' y='68' text-anchor='end' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>Artificial Intelligence</text>
-  <path d='M 244 92 C 221 92, 221 120, 198 120' stroke='#F0883E' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='75' y1='130' x2='198' y2='130' stroke='#F0883E' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='198' cy='120' r='3.5' fill='#0D1117' stroke='#F0883E' stroke-width='1.8'/>
-  <text x='188' y='124' text-anchor='end' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>Machine Learning</text>
-  <rect x='244' y='75' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
-  <rect x='244' y='81' width='3.5' height='22' rx='1.75' fill='#F0883E'/>
-  <text x='303' y='96.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>AI &amp; ML</text>
-  <path d='M 402 270 C 380 270, 380 270, 358 270' stroke='#BC8CFF' stroke-width='2.6' stroke-opacity='0.78' stroke-linecap='round' fill='none'/>
-  <path d='M 244 270 C 221 270, 221 214, 198 214' stroke='#BC8CFF' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='95' y1='224' x2='198' y2='224' stroke='#BC8CFF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='198' cy='214' r='3.5' fill='#0D1117' stroke='#BC8CFF' stroke-width='1.8'/>
-  <text x='188' y='218' text-anchor='end' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>Deep Learning</text>
-  <path d='M 244 270 C 221 270, 221 270, 198 270' stroke='#BC8CFF' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='163' y1='280' x2='198' y2='280' stroke='#BC8CFF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='198' cy='270' r='3.5' fill='#0D1117' stroke='#BC8CFF' stroke-width='1.8'/>
-  <text x='188' y='274' text-anchor='end' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>NLP</text>
-  <path d='M 244 270 C 221 270, 221 326, 198 326' stroke='#BC8CFF' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='82' y1='336' x2='198' y2='336' stroke='#BC8CFF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='198' cy='326' r='3.5' fill='#0D1117' stroke='#BC8CFF' stroke-width='1.8'/>
-  <text x='188' y='330' text-anchor='end' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>Computer Vision</text>
-  <rect x='244' y='253' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
-  <rect x='244' y='259' width='3.5' height='22' rx='1.75' fill='#BC8CFF'/>
-  <text x='303' y='274.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>Neural &amp; Vision</text>
-  <path d='M 402 270 C 380 270, 380 448, 358 448' stroke='#39C5CF' stroke-width='2.6' stroke-opacity='0.78' stroke-linecap='round' fill='none'/>
-  <path d='M 244 448 C 221 448, 221 420, 198 420' stroke='#39C5CF' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='95' y1='430' x2='198' y2='430' stroke='#39C5CF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='198' cy='420' r='3.5' fill='#0D1117' stroke='#39C5CF' stroke-width='1.8'/>
-  <text x='188' y='424' text-anchor='end' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>Generative AI</text>
-  <path d='M 244 448 C 221 448, 221 476, 198 476' stroke='#39C5CF' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='163' y1='486' x2='198' y2='486' stroke='#39C5CF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='198' cy='476' r='3.5' fill='#0D1117' stroke='#39C5CF' stroke-width='1.8'/>
-  <text x='188' y='480' text-anchor='end' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>RAG</text>
-  <rect x='244' y='431' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
-  <rect x='244' y='437' width='3.5' height='22' rx='1.75' fill='#39C5CF'/>
-  <text x='303' y='452.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>GenAI &amp; RAG</text>
-  <path d='M 558 270 C 580 270, 580 92, 602 92' stroke='#58A6FF' stroke-width='2.6' stroke-opacity='0.78' stroke-linecap='round' fill='none'/>
-  <path d='M 716 92 C 739 92, 739 64, 762 64' stroke='#58A6FF' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='762' y1='74' x2='912' y2='74' stroke='#58A6FF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='762' cy='64' r='3.5' fill='#0D1117' stroke='#58A6FF' stroke-width='1.8'/>
-  <text x='772' y='68' text-anchor='start' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>Software Engineering</text>
-  <path d='M 716 92 C 739 92, 739 120, 762 120' stroke='#58A6FF' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='762' y1='130' x2='878' y2='130' stroke='#58A6FF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='762' cy='120' r='3.5' fill='#0D1117' stroke='#58A6FF' stroke-width='1.8'/>
-  <text x='772' y='124' text-anchor='start' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>Web Development</text>
-  <rect x='602' y='75' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
-  <rect x='712.5' y='81' width='3.5' height='22' rx='1.75' fill='#58A6FF'/>
-  <text x='657' y='96.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>Software &amp; Web</text>
-  <path d='M 558 270 C 580 270, 580 270, 602 270' stroke='#3FB950' stroke-width='2.6' stroke-opacity='0.78' stroke-linecap='round' fill='none'/>
-  <path d='M 716 270 C 739 270, 739 242, 762 242' stroke='#3FB950' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='762' y1='252' x2='892' y2='252' stroke='#3FB950' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='762' cy='242' r='3.5' fill='#0D1117' stroke='#3FB950' stroke-width='1.8'/>
-  <text x='772' y='246' text-anchor='start' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>Conversational AI</text>
-  <path d='M 716 270 C 739 270, 739 298, 762 298' stroke='#3FB950' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='762' y1='308' x2='885' y2='308' stroke='#3FB950' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='762' cy='298' r='3.5' fill='#0D1117' stroke='#3FB950' stroke-width='1.8'/>
-  <text x='772' y='302' text-anchor='start' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>Agentic AI &amp; MCP</text>
-  <rect x='602' y='253' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
-  <rect x='712.5' y='259' width='3.5' height='22' rx='1.75' fill='#3FB950'/>
-  <text x='657' y='274.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>Voice &amp; Agents</text>
-  <path d='M 558 270 C 580 270, 580 448, 602 448' stroke='#F778BA' stroke-width='2.6' stroke-opacity='0.78' stroke-linecap='round' fill='none'/>
-  <path d='M 716 448 C 739 448, 739 420, 762 420' stroke='#F778BA' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='762' y1='430' x2='878' y2='430' stroke='#F778BA' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='762' cy='420' r='3.5' fill='#0D1117' stroke='#F778BA' stroke-width='1.8'/>
-  <text x='772' y='424' text-anchor='start' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>AI Coding Tools</text>
-  <path d='M 716 448 C 739 448, 739 476, 762 476' stroke='#F778BA' stroke-width='1.7' stroke-opacity='0.65' stroke-linecap='round' fill='none'/>
-  <line x1='762' y1='486' x2='865' y2='486' stroke='#F778BA' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round'/>
-  <circle cx='762' cy='476' r='3.5' fill='#0D1117' stroke='#F778BA' stroke-width='1.8'/>
-  <text x='772' y='480' text-anchor='start' fill='#E6EDF3' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='13' font-weight='600'>AI Assistants</text>
-  <rect x='602' y='431' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
-  <rect x='712.5' y='437' width='3.5' height='22' rx='1.75' fill='#F778BA'/>
-  <text x='657' y='452.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>AI Tools</text>
+  <path d='M 402 270 C 384 270, 384 92, 366 92' stroke='#F0883E' stroke-width='2.6' stroke-opacity='0.82' stroke-linecap='round' fill='none'/>
+  <path d='M 252 92 C 228 92, 228 64, 204 64' stroke='#F0883E' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='12' y='49' width='192' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='200.5' y='54' width='3.5' height='20' rx='1.75' fill='#F0883E'/>
+  <text x='106' y='68' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>Artificial Intelligence</text>
+  <path d='M 252 92 C 228 92, 228 120, 204 120' stroke='#F0883E' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='62' y='105' width='142' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='200.5' y='110' width='3.5' height='20' rx='1.75' fill='#F0883E'/>
+  <text x='131' y='124' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>Machine Learning</text>
+  <rect x='252' y='75' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
+  <rect x='252' y='81' width='3.5' height='22' rx='1.75' fill='#F0883E'/>
+  <text x='311' y='96.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>AI &amp; ML</text>
+  <path d='M 402 270 C 384 270, 384 270, 366 270' stroke='#BC8CFF' stroke-width='2.6' stroke-opacity='0.82' stroke-linecap='round' fill='none'/>
+  <path d='M 252 270 C 228 270, 228 214, 204 214' stroke='#BC8CFF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='84' y='199' width='120' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='200.5' y='204' width='3.5' height='20' rx='1.75' fill='#BC8CFF'/>
+  <text x='142' y='218' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>Deep Learning</text>
+  <path d='M 252 270 C 228 270, 228 270, 204 270' stroke='#BC8CFF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='130' y='255' width='74' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='200.5' y='260' width='3.5' height='20' rx='1.75' fill='#BC8CFF'/>
+  <text x='165' y='274' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>NLP</text>
+  <path d='M 252 270 C 228 270, 228 326, 204 326' stroke='#BC8CFF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='70' y='311' width='134' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='200.5' y='316' width='3.5' height='20' rx='1.75' fill='#BC8CFF'/>
+  <text x='135' y='330' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>Computer Vision</text>
+  <rect x='252' y='253' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
+  <rect x='252' y='259' width='3.5' height='22' rx='1.75' fill='#BC8CFF'/>
+  <text x='311' y='274.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>Neural &amp; Vision</text>
+  <path d='M 402 270 C 384 270, 384 448, 366 448' stroke='#39C5CF' stroke-width='2.6' stroke-opacity='0.82' stroke-linecap='round' fill='none'/>
+  <path d='M 252 448 C 228 448, 228 420, 204 420' stroke='#39C5CF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='84' y='405' width='120' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='200.5' y='410' width='3.5' height='20' rx='1.75' fill='#39C5CF'/>
+  <text x='142' y='424' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>Generative AI</text>
+  <path d='M 252 448 C 228 448, 228 476, 204 476' stroke='#39C5CF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='130' y='461' width='74' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='200.5' y='466' width='3.5' height='20' rx='1.75' fill='#39C5CF'/>
+  <text x='165' y='480' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>RAG</text>
+  <rect x='252' y='431' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
+  <rect x='252' y='437' width='3.5' height='22' rx='1.75' fill='#39C5CF'/>
+  <text x='311' y='452.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>GenAI &amp; RAG</text>
+  <path d='M 558 270 C 576 270, 576 92, 594 92' stroke='#58A6FF' stroke-width='2.6' stroke-opacity='0.82' stroke-linecap='round' fill='none'/>
+  <path d='M 708 92 C 732 92, 732 64, 756 64' stroke='#58A6FF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='756' y='49' width='170' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='756' y='54' width='3.5' height='20' rx='1.75' fill='#58A6FF'/>
+  <text x='843' y='68' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>Software Engineering</text>
+  <path d='M 708 92 C 732 92, 732 120, 756 120' stroke='#58A6FF' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='756' y='105' width='134' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='756' y='110' width='3.5' height='20' rx='1.75' fill='#58A6FF'/>
+  <text x='825' y='124' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>Web Development</text>
+  <rect x='594' y='75' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
+  <rect x='704.5' y='81' width='3.5' height='22' rx='1.75' fill='#58A6FF'/>
+  <text x='649' y='96.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>Software &amp; Web</text>
+  <path d='M 558 270 C 576 270, 576 270, 594 270' stroke='#3FB950' stroke-width='2.6' stroke-opacity='0.82' stroke-linecap='round' fill='none'/>
+  <path d='M 708 270 C 732 270, 732 242, 756 242' stroke='#3FB950' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='756' y='227' width='149' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='756' y='232' width='3.5' height='20' rx='1.75' fill='#3FB950'/>
+  <text x='832.5' y='246' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>Conversational AI</text>
+  <path d='M 708 270 C 732 270, 732 298, 756 298' stroke='#3FB950' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='756' y='283' width='142' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='756' y='288' width='3.5' height='20' rx='1.75' fill='#3FB950'/>
+  <text x='829' y='302' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>Agentic AI &amp; MCP</text>
+  <rect x='594' y='253' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
+  <rect x='704.5' y='259' width='3.5' height='22' rx='1.75' fill='#3FB950'/>
+  <text x='649' y='274.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>Voice &amp; Agents</text>
+  <path d='M 558 270 C 576 270, 576 448, 594 448' stroke='#F778BA' stroke-width='2.6' stroke-opacity='0.82' stroke-linecap='round' fill='none'/>
+  <path d='M 708 448 C 732 448, 732 420, 756 420' stroke='#F778BA' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='756' y='405' width='134' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='756' y='410' width='3.5' height='20' rx='1.75' fill='#F778BA'/>
+  <text x='825' y='424' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>AI Coding Tools</text>
+  <path d='M 708 448 C 732 448, 732 476, 756 476' stroke='#F778BA' stroke-width='1.8' stroke-opacity='0.75' stroke-linecap='round' fill='none'/>
+  <rect x='756' y='461' width='120' height='30' rx='7' fill='#161B22' stroke='#30363D' stroke-width='1.2'/>
+  <rect x='756' y='466' width='3.5' height='20' rx='1.75' fill='#F778BA'/>
+  <text x='818' y='480' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='600'>AI Assistants</text>
+  <rect x='594' y='431' width='114' height='34' rx='8' fill='#161B22' stroke='#30363D' stroke-width='1.3'/>
+  <rect x='704.5' y='437' width='3.5' height='22' rx='1.75' fill='#F778BA'/>
+  <text x='649' y='452.5' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='12' font-weight='700'>AI Tools</text>
   <rect x='406' y='246' width='156' height='56' rx='14' fill='#0D1117' stroke='#30363D' stroke-width='1.2'/>
   <rect x='402' y='242' width='156' height='56' rx='14' fill='#161B22' stroke='#8B949E' stroke-width='1.6'/>
   <text x='480' y='276' text-anchor='middle' fill='#F0F6FC' font-family='Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif' font-size='17' font-weight='800' letter-spacing='-0.3'>Tools &amp; Tech</text>
