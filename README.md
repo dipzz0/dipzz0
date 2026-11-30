@@ -51,8 +51,9 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
       <a href="https://github.com/dipzz0/AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition">
         <strong>AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition</strong>
       </a>
-      <br /><br />
-      <strong>Google Colab X Gemma 4: AI Chat Assistant (TPU Edition)</strong> is an open-source conversational pipeline designed to run Google's ~4B parameter Gemma 4 model natively on Google Cloud TPU hardware without costly GPUs. It eliminates typical cloud notebook limitations—such as recurring multi-gigabyte downloads, memory crashes, and lost conversation history—by pairing PyTorch XLA bfloat16 execution with Google Drive persistent caching and an asynchronous JSON memory manager. The result is a fast, responsive streaming chat assistant operating seamlessly on Google Colab's free tier.
+      <p align="justify">
+        <strong>Google Colab X Gemma 4: AI Chat Assistant (TPU Edition)</strong> is an open-source conversational pipeline designed to run Google's ~4B parameter Gemma 4 model natively on Google Cloud TPU hardware without costly GPUs. It eliminates typical cloud notebook limitations—such as recurring multi-gigabyte downloads, memory crashes, and lost conversation history—by pairing PyTorch XLA bfloat16 execution with Google Drive persistent caching and an asynchronous JSON memory manager. The result is a fast, responsive streaming chat assistant operating seamlessly on Google Colab's free tier.
+      </p>
     </td>
   </tr>
   <tr>
@@ -65,8 +66,9 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
       <a href="https://github.com/dipzz0/Rekor-OS">
         <strong>Rekor/OS | Multi-Object Tracking for Video</strong>
       </a>
-      <br /><br />
-      <strong>Rekor/OS</strong> is a privacy-first, browser-based computer vision platform designed for multi-object detection and tracking in video streams. Instead of sending sensitive video feeds to remote cloud GPUs, it executes YOLOv10 ONNX models directly on the client's device using Transformers.js, WebGPU, and WebAssembly workers. Users can analyze uploaded clips or live camera feeds, inspect synchronized side-by-side detections across 80 object classes, and export annotated WEBM videos along with structured JSON logs.
+      <p align="justify">
+        <strong>Rekor/OS</strong> is a privacy-first, browser-based computer vision platform designed for multi-object detection and tracking in video streams. Instead of sending sensitive video feeds to remote cloud GPUs, it executes YOLOv10 ONNX models directly on the client's device using Transformers.js, WebGPU, and WebAssembly workers. Users can analyze uploaded clips or live camera feeds, inspect synchronized side-by-side detections across 80 object classes, and export annotated WEBM videos along with structured JSON logs.
+      </p>
     </td>
   </tr>
   <tr>
@@ -79,8 +81,9 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
       <a href="https://github.com/dipzz0/Sarthi-AI">
         <strong>Sarthi AI | Book Buses, Autos &amp; Trains</strong>
       </a>
-      <br /><br />
-      <strong>Sarthi AI</strong> is an intelligent, all-in-one urban mobility platform built for daily commuters. Instead of switching between separate apps for train timetables, metro maps, and auto fares, commuters can plan complete door-to-door journeys in one place. Powered by Google Gemini Flash, OpenAI TTS, and real-time computer vision, it also includes a Hindi/Hinglish voice assistant, live camera pothole detection, automated grievance filing, and a 1-tap GPS emergency SOS safety net.
+      <p align="justify">
+        <strong>Sarthi AI</strong> is an intelligent, all-in-one urban mobility platform built for daily commuters. Instead of switching between separate apps for train timetables, metro maps, and auto fares, commuters can plan complete door-to-door journeys in one place. Powered by Google Gemini Flash, OpenAI TTS, and real-time computer vision, it also includes a Hindi/Hinglish voice assistant, live camera pothole detection, automated grievance filing, and a 1-tap GPS emergency SOS safety net.
+      </p>
     </td>
   </tr>
   <tr>
@@ -93,8 +96,9 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
       <a href="https://github.com/dipzz0/Shopmate-AI">
         <strong>ShopMate | Smart Shop Management with AI</strong>
       </a>
-      <br /><br />
-      <strong>Shopmate AI</strong> is a mobile-first retail operating system and smart POS platform built to modernize local stores and kirana counters. Instead of managing manual bahi-khata notebooks or expensive desktop billing software, merchants can turn any smartphone browser into a full checkout terminal. Powered by Google Gemini 2.5 Flash, Web Speech API, and Supabase, it streamlines camera barcode scanning, live inventory alerts, voice-guided queries, and 1-click WhatsApp credit reminders.
+      <p align="justify">
+        <strong>Shopmate AI</strong> is a mobile-first retail operating system and smart POS platform built to modernize local stores and kirana counters. Instead of managing manual bahi-khata notebooks or expensive desktop billing software, merchants can turn any smartphone browser into a full checkout terminal. Powered by Google Gemini 2.5 Flash, Web Speech API, and Supabase, it streamlines camera barcode scanning, live inventory alerts, voice-guided queries, and 1-click WhatsApp credit reminders.
+      </p>
     </td>
   </tr>
   <tr>
@@ -107,8 +111,9 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
       <a href="https://github.com/dipzz0/Zoo-Explorer-AI">
         <strong>Zoo Explorer AI | Discover Wildlife with AI</strong>
       </a>
-      <br /><br />
-      <strong>Zoo-Explorer-AI</strong> is an AI-powered wildlife discovery web and Android platform designed to transform traditional zoo visits into engaging digital explorations. Visitors can point their camera at animals, trees, or flowers to instantly identify species using Google Gemini 2.5 Flash vision, listen to hands-free audio guides powered by Web Speech API, explore interactive zoo maps, book visitor tickets, and save their personal wildlife scan history.
+      <p align="justify">
+        <strong>Zoo-Explorer-AI</strong> is an AI-powered wildlife discovery web and Android platform designed to transform traditional zoo visits into engaging digital explorations. Visitors can point their camera at animals, trees, or flowers to instantly identify species using Google Gemini 2.5 Flash vision, listen to hands-free audio guides powered by Web Speech API, explore interactive zoo maps, book visitor tickets, and save their personal wildlife scan history.
+      </p>
     </td>
   </tr>
 </table>
