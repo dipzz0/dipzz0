@@ -30,10 +30,10 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Skills | Technologies
 
 <p align="center">
-  <img src="./assets/tools-mindmap.svg" alt="Tools &amp; Tech Mind Map" width="100%" />
+  <img src="./assets/tools-mindmap.svg" alt="Skills | Technologies Mind Map" width="100%" />
 </p>
 
 ---
