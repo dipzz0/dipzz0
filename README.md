@@ -12,6 +12,8 @@
 
 ### 👋 Hi, I’m Dipesh, you can call me Dipzz.
 
+<div align="justify">
+
 An **AI/ML Software Engineer** focused on building scalable applications and practical AI solutions that solve real-world problems.
 
 For me, coding isn’t about throwing fancy tech into an app just because it’s trending. Whether I’m working on Web Development or Artificial Intelligence, I start with one simple question: **how can we make a complicated, time-consuming task feel effortless?**
@@ -19,14 +21,16 @@ For me, coding isn’t about throwing fancy tech into an app just because it’s
 Over time, I’ve built my foundation across both **Software Engineering** and modern **Artificial Intelligence** — connecting clean web interfaces with smart backend logic and intelligent models.
 
 #### ⚡ What I Work On :
-- 🤖 **Generative AI & Agentic AI :** I build AI systems that go beyond basic chatbots — using LLMs, tool-calling, voice workflows, MCP and APIs so AI agents can reason, plan steps, and take real actions.
-- 🧠 **ML, DL & NLP :** I work with Machine Learning, Deep Learning, Natural Language Processing, and Computer Vision — helping apps understand human language, analyze text or speech, and recognize objects in real time right inside the browser.
-- 🌐 **Software & Full-Stack Web Development :** I enjoy taking an idea from scratch to a live web product — designing responsive frontends, building reliable APIs, structuring PostgreSQL databases, and keeping user data secure.
+- **Generative AI & Agentic AI :** I build AI systems that go beyond basic chatbots — using LLMs, tool-calling, voice workflows, MCP and APIs so AI agents can reason, plan steps, and take real actions.
+- **ML, DL & NLP :** I work with Machine Learning, Deep Learning, Natural Language Processing, and Computer Vision — helping apps understand human language, analyze text or speech, and recognize objects in real time right inside the browser.
+- **Software & Full-Stack Web Development :** I enjoy taking an idea from scratch to a live web product — designing responsive frontends, building reliable APIs, structuring PostgreSQL databases, and keeping user data secure.
 
 #### 🧭 How I Approach My Work :
-- ✨ **Keep it simple for the user :** Even if the backend or AI model is complex, the screen in front of the user should feel fast, intuitive, and easy to use.
-- 🔗 **Connect the full picture :** I understand how frontend interfaces, backend APIs, databases, and AI models fit together — which helps me collaborate smoothly and ship complete features faster.
-- 🚀 **Keep learning, keep shipping :** Tech changes every month, especially in AI. I stay sharp by building real things, testing new ideas, and learning directly from hands-on work.
+- **Keep it simple for the user :** Even if the backend or AI model is complex, the screen in front of the user should feel fast, intuitive, and easy to use.
+- **Connect the full picture :** I understand how frontend interfaces, backend APIs, databases, and AI models fit together — which helps me collaborate smoothly and ship complete features faster.
+- **Keep learning, keep shipping :** Tech changes every month, especially in AI. I stay sharp by building real things, testing new ideas, and learning directly from hands-on work.
+
+</div>
 
 ---
 
