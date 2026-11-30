@@ -38,60 +38,24 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
 
 ---
 
-### 🚀 Featured Projects
-> 💡 *Click any project card below to jump straight to its GitHub repository.*
+### 🚀 Projects
 
-<p align="center">
-  <a href="https://github.com/dipzz0/Rekor-OS" title="Open Rekor-OS repository">
-    <img src="./assets/cards/rekor-os.svg" alt="Rekor-OS" width="48%" />
-  </a>&nbsp;
-  <a href="https://github.com/dipzz0/CargamezVision" title="Open CargamezVision repository">
-    <img src="./assets/cards/cargamez-vision.svg" alt="CargamezVision" width="48%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/dipzz0/Zoo-Explorer-AI" title="Open Zoo-Explorer-AI repository">
-    <img src="./assets/cards/zoo-explorer-ai.svg" alt="Zoo-Explorer-AI" width="48%" />
-  </a>&nbsp;
-  <a href="https://github.com/dipzz0/Sarthi-AI" title="Open Sarthi-AI repository">
-    <img src="./assets/cards/sarthi-ai.svg" alt="Sarthi-AI" width="48%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/dipzz0/Shopmate-AI" title="Open Shopmate-AI repository">
-    <img src="./assets/cards/shopmate-ai.svg" alt="Shopmate-AI" width="48%" />
-  </a>&nbsp;
-  <a href="https://github.com/dipzz0/LogiFlow" title="Open LogiFlow repository">
-    <img src="./assets/cards/logiflow.svg" alt="LogiFlow" width="48%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/dipzz0/AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition" title="Open AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition repository">
-    <img src="./assets/cards/gemma4-tpu.svg" alt="Gemma-4-TPU-Assistant" width="48%" />
-  </a>&nbsp;
-  <a href="https://github.com/dipzz0/Object-detectionCV" title="Open Object-detectionCV repository">
-    <img src="./assets/cards/object-detection-cv.svg" alt="Object-detectionCV" width="48%" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>🔬 Computer Vision Labs</strong>
-</p>
-
-<p align="center">
-  <a href="https://github.com/dipzz0/Pedestrian-detectionCV" title="Open Pedestrian-detectionCV repository">
-    <img src="./assets/cards/pedestrian-detection-cv.svg" alt="Pedestrian-detectionCV" width="31.5%" />
-  </a>&nbsp;
-  <a href="https://github.com/dipzz0/Face-recognitionCV" title="Open Face-recognitionCV repository">
-    <img src="./assets/cards/face-recognition-cv.svg" alt="Face-recognitionCV" width="31.5%" />
-  </a>&nbsp;
-  <a href="https://github.com/dipzz0/Face-detectionCV" title="Open Face-detectionCV repository">
-    <img src="./assets/cards/face-detection-cv.svg" alt="Face-detectionCV" width="31.5%" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="290" align="center" valign="middle">
+      <a href="https://github.com/dipzz0/AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition" title="Open AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition repository">
+        <img src="./assets/projects/gemma4-colab.jpg" alt="AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition" width="270" />
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/dipzz0/AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition">
+        <strong>AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition</strong>
+      </a>
+      <br /><br />
+      <strong>Google Colab X Gemma 4: AI Chat Assistant (TPU Edition)</strong> is an open-source conversational pipeline designed to run Google's ~4B parameter Gemma 4 model natively on Google Cloud TPU hardware without costly GPUs. It eliminates typical cloud notebook limitations—such as recurring multi-gigabyte downloads, memory crashes, and lost conversation history—by pairing PyTorch XLA bfloat16 execution with Google Drive persistent caching and an asynchronous JSON memory manager. The result is a fast, responsive streaming chat assistant operating seamlessly on Google Colab's free tier.
+    </td>
+  </tr>
+</table>
 
 ---
 
