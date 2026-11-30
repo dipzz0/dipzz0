@@ -1,0 +1,24 @@
+<svg width="860" height="170" viewBox="0 0 860 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="860" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090C10"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#090C10"/>
+    </linearGradient>
+    <linearGradient id="wordGrad" x1="120" y1="20" x2="740" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9CA3AF"/>
+      <stop offset="35%" stop-color="#F0F6FC"/>
+      <stop offset="65%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#9CA3AF"/>
+    </linearGradient>
+    <linearGradient id="glowLine" x1="80" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E6EDF3" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="168" rx="18" fill="url(#footerBg)" stroke="#272E3A" stroke-width="1.5"/>
+  <rect x="80" y="1" width="700" height="2" fill="url(#glowLine)"/>
+  <text x="430" y="106" text-anchor="middle" fill="url(#wordGrad)" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="-2.5">Dipzz.Github</text>
+  <text x="430" y="142" text-anchor="middle" fill="#8B949E" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="3.2">CRAFTED WITH CODE · AI · PASSION</text>
+</svg>

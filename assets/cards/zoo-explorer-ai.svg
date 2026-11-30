@@ -1,0 +1,46 @@
+<svg width="420" height="190" viewBox="0 0 420 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg_zooexplorerai" x1="0" y1="0" x2="420" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <linearGradient id="top_zooexplorerai" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="418" height="188" rx="14" fill="url(#bg_zooexplorerai)" stroke="#272E3A" stroke-width="1.5"/>
+  <rect x="20" y="1" width="380" height="2.5" rx="1.25" fill="url(#top_zooexplorerai)">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Category pill + live pulse dot -->
+  <circle cx="30" cy="30" r="4" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="34" fill="#34D399" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">MULTIMODAL WILDLIFE PWA</text>
+
+  <!-- Open repo badge -->
+  <rect x="314" y="19" width="84" height="22" rx="11" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="356" y="34" text-anchor="middle" fill="#E6EDF3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="600">Open Repo &#8599;</text>
+
+  <!-- Project Name prominently on card -->
+  <text x="24" y="68" fill="#F0F6FC" font-family="Segoe UI, Ubuntu, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3">Zoo-Explorer-AI</text>
+
+  <!-- 2-line description -->
+  <text x="24" y="95" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">Mobile-first zoo companion with AI animal vision,</text>
+  <text x="24" y="114" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5">Gemini naturalist voice chat &amp; zone mapping.</text>
+
+  <!-- Tech pills -->
+  <rect x="24" y="138" width="78" height="22" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="63" y="153" text-anchor="middle" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">React 19</text>  <rect x="110" y="138" width="85" height="22" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="152.5" y="153" text-anchor="middle" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">Gemini AI</text>  <rect x="203" y="138" width="56" height="22" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="231" y="153" text-anchor="middle" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">Voice</text>  <rect x="267" y="138" width="52" height="22" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="293" y="153" text-anchor="middle" fill="#C9D1D9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">PWA</text>
+
+  <!-- Footer language indicator -->
+  <circle cx="330" cy="175" r="4" fill="#3178C6"/>
+  <text x="340" y="179" fill="#8B949E" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="600">TypeScript</text>
+</svg>
