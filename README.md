@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.webp" alt="Dipzz.Github Animated Banner" width="100%" />
+  <img src="./assets/banner-hd.webp" alt="Dipzz.Github Animated Banner" width="100%" />
 </p>
 
 <h1 align="center">Dipzz.Github</h1>
