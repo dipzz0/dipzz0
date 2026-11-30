@@ -10,22 +10,22 @@
 
 ---
 
-### Ã°Å¸â€˜â€¹ Hii, I am Dipesh , but you can call me Dipzz
+### 👋 Hii, I am Dipesh , but you can call me Dipzz
 
 I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI/UX Designer** who loves blending clean engineering with intelligent systems to craft fast, human-centered web apps and real-time computer vision experiences.
 
-- Ã¢Å¡Â¡ **AI Full-Stack & Web Development:** Building modern, responsive apps using **React 19**, **TanStack Start/Router**, **TypeScript**, **Tailwind CSS**, and **Supabase**.
-- Ã°Å¸â€˜ÂÃ¯Â¸Â **Computer Vision & Deep Learning:** Creating real-time object detection, tracking, face recognition, and hand-gesture 3D experiences with **YOLOv8**, **MediaPipe**, **OpenCV**, **RetinaFace**, **ONNX Runtime Web**, and **WebGPU**.
-- Ã°Å¸Â¤â€“ **Generative AI & Cloud TPU:** Experimenting with **Gemini** & **Gemma 4** models on **Google Cloud TPU / Colab** and voice-assisted AI workflows.
-- Ã°Å¸Å½Â¨ **UI/UX, Frontend & AI Vibe Coding:** Turning ideas into handcrafted, interactive digital products with an eye for motion, clarity, and detail.
-- Ã°Å¸â€œÅ  **AI Data & Research Analyst:** Exploring data-driven insights and emerging AI tooling to build practical real-world solutions.
+- ⚡ **AI Full-Stack & Web Development:** Building modern, responsive apps using **React 19**, **TanStack Start/Router**, **TypeScript**, **Tailwind CSS**, and **Supabase**.
+- 👁️ **Computer Vision & Deep Learning:** Creating real-time object detection, tracking, face recognition, and hand-gesture 3D experiences with **YOLOv8**, **MediaPipe**, **OpenCV**, **RetinaFace**, **ONNX Runtime Web**, and **WebGPU**.
+- 🤖 **Generative AI & Cloud TPU:** Experimenting with **Gemini** & **Gemma 4** models on **Google Cloud TPU / Colab** and voice-assisted AI workflows.
+- 🎨 **UI/UX, Frontend & AI Vibe Coding:** Turning ideas into handcrafted, interactive digital products with an eye for motion, clarity, and detail.
+- 📊 **AI Data & Research Analyst:** Exploring data-driven insights and emerging AI tooling to build practical real-world solutions.
 
 ---
 
-### Ã°Å¸â€ºÂ Ã¯Â¸Â Tech Stack & Tools
+### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <strong>Ã¢Å¡Â¡ Languages &amp; Web Stack</strong>
+  <strong>⚡ Languages &amp; Web Stack</strong>
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@ I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI
 <br />
 
 <p align="center">
-  <strong>Ã°Å¸Â§Â  AI, Computer Vision &amp; Developer Tools</strong>
+  <strong>🧠 AI, Computer Vision &amp; Developer Tools</strong>
 </p>
 
 <p align="center">
@@ -67,8 +67,8 @@ I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI
 
 ---
 
-### Ã°Å¸Å¡â‚¬ Featured Projects
-> Ã°Å¸â€™Â¡ *Click any project card below to jump straight to its GitHub repository.*
+### 🚀 Featured Projects
+> 💡 *Click any project card below to jump straight to its GitHub repository.*
 
 <p align="center">
   <a href="https://github.com/dipzz0/Rekor-OS" title="Open Rekor-OS repository">
@@ -107,7 +107,7 @@ I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI
 </p>
 
 <p align="center">
-  <strong>Ã°Å¸â€Â¬ Computer Vision Labs</strong>
+  <strong>🔬 Computer Vision Labs</strong>
 </p>
 
 <p align="center">
@@ -124,11 +124,11 @@ I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI
 
 ---
 
-### Ã°Å¸Å’Â Explore More & Connect
+### 🌐 Explore More & Connect
 
 <p align="center">
   <a href="https://dipzzportfolio.lovable.app" title="Visit Dipzz Portfolio">
-    <img src="https://img.shields.io/badge/Ã°Å¸Å’Â_Portfolio-dipzzportfolio.lovable.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/🌐_Portfolio-dipzzportfolio.lovable.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
   </a>&nbsp;&nbsp;
   <a href="https://github.com/dipzz0" title="Visit Dipzz GitHub Profile">
     <img src="https://img.shields.io/badge/GitHub-@dipzz0-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
