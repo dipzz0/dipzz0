@@ -33,45 +33,7 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
 ### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <strong>⚡ Languages &amp; Web Stack</strong>
-</p>
-
-<p align="center">
-  <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" width="46" height="46" /></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" width="46" height="46" /></a>&nbsp;
-  <a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" width="46" height="46" /></a>&nbsp;
-  <a href="https://react.dev/" title="React 19"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" width="46" height="46" /></a>&nbsp;
-  <a href="https://tanstack.com/" title="TanStack Start &amp; Router"><img src="./assets/icons/tanstack.svg" alt="TanStack" width="46" height="46" /></a>&nbsp;
-  <a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" width="46" height="46" /></a>&nbsp;
-  <a href="https://vitejs.dev/" title="Vite"><img src="https://skillicons.dev/icons?i=vite&theme=dark" alt="Vite" width="46" height="46" /></a>&nbsp;
-  <a href="https://threejs.org/" title="Three.js / WebGL"><img src="https://skillicons.dev/icons?i=threejs&theme=dark" alt="Three.js" width="46" height="46" /></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" width="46" height="46" /></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS3" width="46" height="46" /></a>&nbsp;
-  <a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" width="46" height="46" /></a>&nbsp;
-  <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" width="46" height="46" /></a>&nbsp;
-  <a href="https://supabase.com/" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" alt="Supabase" width="46" height="46" /></a>
-</p>
-
-<br />
-
-<p align="center">
-  <strong>🧠 AI, Computer Vision &amp; Developer Tools</strong>
-</p>
-
-<p align="center">
-  <a href="https://pytorch.org/" title="PyTorch / PyTorch XLA"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" width="46" height="46" /></a>&nbsp;
-  <a href="https://opencv.org/" title="OpenCV"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" width="46" height="46" /></a>&nbsp;
-  <a href="https://ai.google.dev/" title="Gemini &amp; Gemma AI"><img src="./assets/icons/gemini.svg" alt="Gemini &amp; Gemma AI" width="46" height="46" /></a>&nbsp;
-  <a href="https://huggingface.co/" title="Hugging Face"><img src="./assets/icons/huggingface.svg" alt="Hugging Face" width="46" height="46" /></a>&nbsp;
-  <a href="https://onnxruntime.ai/" title="ONNX Runtime Web"><img src="./assets/icons/onnx.svg" alt="ONNX Runtime" width="46" height="46" /></a>&nbsp;
-  <a href="https://developers.google.com/mediapipe" title="MediaPipe"><img src="./assets/icons/mediapipe.svg" alt="MediaPipe" width="46" height="46" /></a>&nbsp;
-  <a href="https://colab.research.google.com/" title="Google Colab &amp; Cloud TPU"><img src="./assets/icons/colab.svg" alt="Google Colab" width="46" height="46" /></a>&nbsp;
-  <a href="https://www.figma.com/" title="Figma"><img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" width="46" height="46" /></a>&nbsp;
-  <a href="https://code.visualstudio.com/" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" width="46" height="46" /></a>&nbsp;
-  <a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" width="46" height="46" /></a>&nbsp;
-  <a href="https://github.com/dipzz0" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="46" height="46" /></a>&nbsp;
-  <a href="https://www.cloudflare.com/" title="Cloudflare"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" alt="Cloudflare" width="46" height="46" /></a>&nbsp;
-  <a href="https://vercel.com/" title="Vercel"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel" width="46" height="46" /></a>
+  <img src="./assets/tools-mindmap.svg" alt="Tools &amp; Tech Mind Map" width="100%" />
 </p>
 
 ---
