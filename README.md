@@ -10,15 +10,23 @@
 
 ---
 
-### 👋 Hii, I am Dipesh , but you can call me Dipzz
+### 👋 Hi, I’m Dipesh, you can call me Dipzz.
 
-I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI/UX Designer** who loves blending clean engineering with intelligent systems to craft fast, human-centered web apps and real-time computer vision experiences.
+An **AI/ML Software Engineer** focused on building scalable applications and practical AI solutions that solve real-world problems.
 
-- ⚡ **AI Full-Stack & Web Development:** Building modern, responsive apps using **React 19**, **TanStack Start/Router**, **TypeScript**, **Tailwind CSS**, and **Supabase**.
-- 👁️ **Computer Vision & Deep Learning:** Creating real-time object detection, tracking, face recognition, and hand-gesture 3D experiences with **YOLOv8**, **MediaPipe**, **OpenCV**, **RetinaFace**, **ONNX Runtime Web**, and **WebGPU**.
-- 🤖 **Generative AI & Cloud TPU:** Experimenting with **Gemini** & **Gemma 4** models on **Google Cloud TPU / Colab** and voice-assisted AI workflows.
-- 🎨 **UI/UX, Frontend & AI Vibe Coding:** Turning ideas into handcrafted, interactive digital products with an eye for motion, clarity, and detail.
-- 📊 **AI Data & Research Analyst:** Exploring data-driven insights and emerging AI tooling to build practical real-world solutions.
+For me, coding isn’t about throwing fancy tech into an app just because it’s trending. Whether I’m working on Web Development or Artificial Intelligence, I start with one simple question: **how can we make a complicated, time-consuming task feel effortless?**
+
+Over time, I’ve built my foundation across both **Software Engineering** and modern **Artificial Intelligence** — connecting clean web interfaces with smart backend logic and intelligent models.
+
+#### ⚡ What I Work On :
+- 🤖 **Generative AI & Agentic AI :** I build AI systems that go beyond basic chatbots — using LLMs, tool-calling, voice workflows, MCP and APIs so AI agents can reason, plan steps, and take real actions.
+- 🧠 **ML, DL & NLP :** I work with Machine Learning, Deep Learning, Natural Language Processing, and Computer Vision — helping apps understand human language, analyze text or speech, and recognize objects in real time right inside the browser.
+- 🌐 **Software & Full-Stack Web Development :** I enjoy taking an idea from scratch to a live web product — designing responsive frontends, building reliable APIs, structuring PostgreSQL databases, and keeping user data secure.
+
+#### 🧭 How I Approach My Work :
+- ✨ **Keep it simple for the user :** Even if the backend or AI model is complex, the screen in front of the user should feel fast, intuitive, and easy to use.
+- 🔗 **Connect the full picture :** I understand how frontend interfaces, backend APIs, databases, and AI models fit together — which helps me collaborate smoothly and ship complete features faster.
+- 🚀 **Keep learning, keep shipping :** Tech changes every month, especially in AI. I stay sharp by building real things, testing new ideas, and learning directly from hands-on work.
 
 ---
 
@@ -40,6 +48,7 @@ I'm a **B.Sc. Computer Science** graduate, **AI Full-Stack Developer**, and **UI
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5" width="46" height="46" /></a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS3" width="46" height="46" /></a>&nbsp;
   <a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js" width="46" height="46" /></a>&nbsp;
+  <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" width="46" height="46" /></a>&nbsp;
   <a href="https://supabase.com/" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" alt="Supabase" width="46" height="46" /></a>
 </p>
 
