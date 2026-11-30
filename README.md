@@ -127,15 +127,9 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
 ### 🌐 Explore More & Connect
 
 <p align="center">
-  <a href="https://dipzz.lovable.app/" title="Visit Dipzz Portfolio">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-dipzz.lovable.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
-  </a>&nbsp;&nbsp;
-  <a href="https://github.com/dipzz0" title="Visit Dipzz GitHub Profile">
-    <img src="https://img.shields.io/badge/GitHub-@dipzz0-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:dipzz9021001@gmail.com" title="Email Dipesh">
-    <img src="https://img.shields.io/badge/Email-dipzz9021001@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
+  <a href="https://dipzz.lovable.app/" title="Visit Dipzz Portfolio"><img src="https://img.shields.io/badge/🌐_Portfolio-dipzz.lovable.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="https://github.com/dipzz0" title="Visit Dipzz GitHub Profile"><img src="https://img.shields.io/badge/GitHub-@dipzz0-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:dipzz9021001@gmail.com" title="Email Dipesh"><img src="https://img.shields.io/badge/Email-dipzz9021001@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 <br />
