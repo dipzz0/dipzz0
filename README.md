@@ -79,22 +79,6 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
   </tr>
   <tr>
     <td width="290" align="center" valign="middle">
-      <a href="https://github.com/dipzz0/Sarthi-AI" title="Open Sarthi-AI repository">
-        <img src="./assets/projects/sarthi-ai.jpg" alt="Sarthi AI" width="270" />
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/dipzz0/Sarthi-AI">
-        <strong>Sarthi AI | Book Buses, Autos &amp; Trains</strong>
-      </a>
-      <br /><br />
-      <p align="justify">
-        <strong>Sarthi AI</strong> is an intelligent, all-in-one urban mobility platform built for daily commuters. Instead of switching between separate apps for train timetables, metro maps, and auto fares, commuters can plan complete door-to-door journeys in one place. Powered by Google Gemini Flash, OpenAI TTS, and real-time computer vision, it also includes a Hindi/Hinglish voice assistant, live camera pothole detection, automated grievance filing, and a 1-tap GPS emergency SOS safety net.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="290" align="center" valign="middle">
       <a href="https://github.com/dipzz0/Shopmate-AI" title="Open Shopmate-AI repository">
         <img src="./assets/projects/shopmate-ai.jpg" alt="Shopmate AI" width="270" />
       </a>
@@ -134,7 +118,7 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
 <p align="center">
   <a href="https://dipzz.lovable.app/" title="Visit Dipzz Portfolio"><img src="https://img.shields.io/badge/🌐_Portfolio-dipzz.lovable.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
   <a href="https://github.com/dipzz0" title="Visit Dipzz GitHub Profile"><img src="https://img.shields.io/badge/GitHub-@dipzz0-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:dipzz9021001@gmail.com" title="Email Dipesh"><img src="https://img.shields.io/badge/Email-dipzz9021001@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="mailto:dipzz9021001@gmail.com" title="Email Dipesh"><img src="https://img.shields.io/badge/Email-dipzz9021001@gmail.com-0D1117?style=for-the-badge&logo=dipzz9021001@gmail.com&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 <br />
