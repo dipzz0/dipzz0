@@ -132,9 +132,10 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
 ### 🌐 Explore More & Connect
 
 <p align="center">
-  <a href="https://dipzzportfolio.vercel.app/" title="Visit Dipzz Portfolio"><img src="https://img.shields.io/badge/🌐_Portfolio-dipzzportfolio.vercel.app-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
-  <a href="https://github.com/dipzz0" title="Visit Dipzz GitHub Profile"><img src="https://img.shields.io/badge/GitHub-@dipzz0-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:dipzz9021001@gmail.com" title="Email Dipesh"><img src="https://img.shields.io/badge/Email-dipzz9021001@gmail.com-0D1117?style=for-the-badge&logo=dipzz9021001@gmail.com&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://dipzzportfolio.vercel.app/" title="Visit Dipesh Portfolio"><img src="./assets/social/portfolio.svg" alt="Portfolio" width="96" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/dipzz0" title="Visit Dipesh GitHub"><img src="./assets/social/github.svg" alt="GitHub" width="96" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/dipzz0/" title="Visit Dipesh LinkedIn"><img src="./assets/social/linkedin.svg" alt="LinkedIn" width="96" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:dipzz9021001@gmail.com" title="Email Dipesh via Gmail"><img src="./assets/social/gmail.svg" alt="Gmail" width="96" /></a>
 </p>
 
 <br />
