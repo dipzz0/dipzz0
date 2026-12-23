@@ -12,17 +12,27 @@
       <stop offset="0%" stop-color="#222831" />
       <stop offset="100%" stop-color="#13171e" />
     </linearGradient>
+    <linearGradient id="dWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    <linearGradient id="pGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eab65b" />
+      <stop offset="100%" stop-color="#c98928" />
+    </linearGradient>
   </defs>
   <g class="card">
     <circle cx="58" cy="50" r="46" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.18">
       <animate attributeName="stroke-opacity" values="0.15;0.45;0.15" dur="3.2s" repeatCount="indefinite" />
     </circle>
     <circle class="ring" cx="58" cy="50" r="43" fill="url(#bg)" stroke="#38bdf8" stroke-opacity="0.72" stroke-width="2" filter="url(#sh)" />
-    <g transform="translate(34, 26)" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="24" cy="24" r="18" stroke="#38bdf8" />
-      <ellipse cx="24" cy="24" rx="8" ry="18" stroke="#38bdf8" />
-      <line x1="6" y1="24" x2="42" y2="24" stroke="#38bdf8" />
-      <path d="M9.5 15h29M9.5 33h29" stroke="#7dd3fc" stroke-opacity="0.85" stroke-width="1.8" />
+    <g transform="translate(36.2, 26.5) scale(0.095)">
+      <!-- White D -->
+      <path fill="url(#dWhite)" d="M 2 0 L 154 0 C 254 0 314 50 314 128 C 314 146 308 164 298 180 L 146 332 L 20 332 L 20 40 C 20 20 12 8 2 0 Z M 64 44 L 64 286 L 136 286 L 256 164 C 264 152 268 140 268 128 C 268 74 226 44 150 44 Z" />
+      <!-- Gold diagonal tapered slash with clean parallel margin -->
+      <polygon fill="url(#pGold)" points="42,448 214,274 390,100 220,280" />
+      <!-- Gold P -->
+      <path fill="url(#pGold)" d="M 332 174 C 406 174 452 208 452 254 C 452 302 404 334 328 334 L 236 334 L 236 452 L 194 494 L 194 286 L 324 286 C 378 286 408 272 408 252 C 408 232 378 216 328 216 L 292 216 Z" />
     </g>
   </g>
   <text x="58" y="122" text-anchor="middle" fill="#7d8590" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.2">Portfolio</text>
