@@ -140,6 +140,8 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
           <img src="./assets/projects-map/center-wheel-dark.svg" alt="GitHub Projects Hub" width="250" />
         </picture>
       </a>
+      <br />
+      <a href="https://github.com/dipzz0/Zoo-Explorer-AI" title="Open Zoo Explorer AI"><img src="./assets/projects-map/pill-11.svg" alt="11. Zoo Explorer AI" width="275" /></a>
     </td>
     <td align="left" valign="middle">
       <a href="https://github.com/dipzz0/TransFlowStudio" title="Open TransFlow Studio"><img src="./assets/projects-map/pill-2.svg" alt="2. TransFlow Studio" width="275" /></a>
