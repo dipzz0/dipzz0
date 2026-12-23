@@ -47,6 +47,22 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
 <table>
   <tr>
     <td width="290" align="center" valign="middle">
+      <a href="https://github.com/dipzz0/DocuSpace-AI" title="Open DocuSpace-AI repository">
+        <img src="./assets/projects/docuspace-ai.jpg" alt="DocuSpace AI" width="270" />
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/dipzz0/DocuSpace-AI">
+        <strong>DocuSpace AI | Dual-Mode Multimodal Enterprise RAG</strong>
+      </a>
+      <br /><br />
+      <p align="justify">
+        <strong>DocuSpace AI</strong> is a unified, privacy-first Dual-Mode AI &amp; Enterprise Document Workspace built across three tailored environments—<strong>Browser (Vercel-ready)</strong>, <strong>Desktop (Windows CPU)</strong>, and <strong>Google Colab (Free T4 GPU)</strong>. It pairs conversational memory with strict document-grounded Hybrid RAG combining dense semantic embeddings, BM25 lexical search, Reciprocal Rank Fusion (RRF), cross-encoder reranking, and multimodal PDF, Office, and Vision analysis. Complete with clickable inline citations, original file preview, soft-delete trash recovery, and prompt-injection/PII guardrails, it delivers a single sleek SaaS experience everywhere.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="290" align="center" valign="middle">
       <a href="https://github.com/dipzz0/AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition" title="Open AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition repository">
         <img src="./assets/projects/gemma4-colab.jpg" alt="AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition" width="270" />
       </a>
