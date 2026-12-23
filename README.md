@@ -116,46 +116,29 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
 ### 🧩 All Projects Architecture Hub
 
 <p align="center">
-  <em>Click any numbered repository node to jump directly to its GitHub repository</em>
+  <a href="https://github.com/dipzz0?tab=repositories" title="Explore all Dipesh Prajapati GitHub repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-map/projects-hub-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects-map/projects-hub-light.svg" />
+      <img src="./assets/projects-map/projects-hub-dark.svg" alt="Dipesh Prajapati GitHub Projects Hub" width="860" />
+    </picture>
+  </a>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="right" valign="middle">
-      <a href="https://github.com/dipzz0/DocuSpace-AI" title="Open DocuSpace AI"><img src="./assets/projects-map/pill-1.svg" alt="1. DocuSpace AI" width="275" /></a>
-      <br />
-      <a href="https://github.com/dipzz0/Nova-AI-Voice-Chat-Studio" title="Open Nova AI Voice"><img src="./assets/projects-map/pill-3.svg" alt="3. Nova AI Voice" width="275" /></a>
-      <br />
-      <a href="https://github.com/dipzz0/AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition" title="Open Gemma 4 TPU"><img src="./assets/projects-map/pill-5.svg" alt="5. Gemma 4 TPU" width="275" /></a>
-      <br />
-      <a href="https://github.com/dipzz0/Shopmate-AI" title="Open Shopmate AI"><img src="./assets/projects-map/pill-7.svg" alt="7. Shopmate AI" width="275" /></a>
-      <br />
-      <a href="https://github.com/dipzz0/CargamezVision" title="Open CargamezVision"><img src="./assets/projects-map/pill-9.svg" alt="9. CargamezVision" width="275" /></a>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://github.com/dipzz0?tab=repositories" title="Explore all Dipesh Prajapati repositories on GitHub">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-map/center-wheel-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects-map/center-wheel-light.svg" />
-          <img src="./assets/projects-map/center-wheel-dark.svg" alt="GitHub Projects Hub" width="250" />
-        </picture>
-      </a>
-      <br />
-      <a href="https://github.com/dipzz0/Zoo-Explorer-AI" title="Open Zoo Explorer AI"><img src="./assets/projects-map/pill-11.svg" alt="11. Zoo Explorer AI" width="275" /></a>
-    </td>
-    <td align="left" valign="middle">
-      <a href="https://github.com/dipzz0/TransFlowStudio" title="Open TransFlow Studio"><img src="./assets/projects-map/pill-2.svg" alt="2. TransFlow Studio" width="275" /></a>
-      <br />
-      <a href="https://github.com/dipzz0/Detection-CV" title="Open Detection CV"><img src="./assets/projects-map/pill-4.svg" alt="4. Detection CV" width="275" /></a>
-      <br />
-      <a href="https://github.com/dipzz0/Rekor-OS" title="Open Rekor OS"><img src="./assets/projects-map/pill-6.svg" alt="6. Rekor OS" width="275" /></a>
-      <br />
-      <a href="https://github.com/dipzz0/Sarthi-AI" title="Open Sarthi AI"><img src="./assets/projects-map/pill-8.svg" alt="8. Sarthi AI" width="275" /></a>
-      <br />
-      <a href="https://github.com/dipzz0/LogiFlow" title="Open LogiFlow"><img src="./assets/projects-map/pill-10.svg" alt="10. LogiFlow" width="275" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/dipzz0/DocuSpace-AI" title="Open DocuSpace AI"><img src="./assets/projects-map/btn-1.svg" alt="1. DocuSpace AI" /></a>
+  <a href="https://github.com/dipzz0/TransFlowStudio" title="Open TransFlow Studio"><img src="./assets/projects-map/btn-2.svg" alt="2. TransFlow Studio" /></a>
+  <a href="https://github.com/dipzz0/Nova-AI-Voice-Chat-Studio" title="Open Nova AI Voice"><img src="./assets/projects-map/btn-3.svg" alt="3. Nova AI Voice" /></a>
+  <a href="https://github.com/dipzz0/Detection-CV" title="Open Detection CV"><img src="./assets/projects-map/btn-4.svg" alt="4. Detection CV" /></a>
+  <a href="https://github.com/dipzz0/AI_Chat_Assistant_Gemma_4_Google_Colab_TPU_Edition" title="Open Gemma 4 TPU"><img src="./assets/projects-map/btn-5.svg" alt="5. Gemma 4 TPU" /></a>
+  <a href="https://github.com/dipzz0/Rekor-OS" title="Open Rekor OS"><img src="./assets/projects-map/btn-6.svg" alt="6. Rekor OS" /></a>
+  <br />
+  <a href="https://github.com/dipzz0/Shopmate-AI" title="Open Shopmate AI"><img src="./assets/projects-map/btn-7.svg" alt="7. Shopmate AI" /></a>
+  <a href="https://github.com/dipzz0/Sarthi-AI" title="Open Sarthi AI"><img src="./assets/projects-map/btn-8.svg" alt="8. Sarthi AI" /></a>
+  <a href="https://github.com/dipzz0/CargamezVision" title="Open CargamezVision"><img src="./assets/projects-map/btn-9.svg" alt="9. CargamezVision" /></a>
+  <a href="https://github.com/dipzz0/LogiFlow" title="Open LogiFlow"><img src="./assets/projects-map/btn-10.svg" alt="10. LogiFlow" /></a>
+  <a href="https://github.com/dipzz0/Zoo-Explorer-AI" title="Open Zoo Explorer AI"><img src="./assets/projects-map/btn-11.svg" alt="11. Zoo Explorer AI" /></a>
+</p>
 
 ---
 

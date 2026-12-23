@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 472" width="920" height="472" role="img" aria-label="Dipesh Prajapati GitHub Projects Hub">
+  <defs>
+    <filter id="ws" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000000" flood-opacity="0.24" />
+    </filter>
+    <filter id="ps" x="-8%" y="-18%" width="118%" height="148%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.28" />
+    </filter>
+  </defs>
+  <path d="M 274.0 46.0 C 329.0 46.0, 411.5 30.0, 426.2 79.9" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="270.0" cy="46.0" r="3.6" fill="#0284c7" /><circle cx="425.1" cy="76.0" r="3.6" fill="#0284c7" /><path d="M 646.0 46.0 C 591.0 46.0, 508.5 30.0, 493.8 79.9" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="650.0" cy="46.0" r="3.6" fill="#ea580c" /><circle cx="494.9" cy="76.0" r="3.6" fill="#ea580c" /><path d="M 274.0 120.0 C 329.0 120.0, 330.0 82.4, 369.3 116.4" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="270.0" cy="120.0" r="3.6" fill="#475569" /><circle cx="366.3" cy="113.8" r="3.6" fill="#475569" /><path d="M 646.0 120.0 C 591.0 120.0, 590.0 82.4, 550.7 116.4" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="650.0" cy="120.0" r="3.6" fill="#dc2626" /><circle cx="553.7" cy="113.8" r="3.6" fill="#dc2626" /><path d="M 274.0 195.0 C 310.0 183.0, 305.2 189.9, 341.2 177.9" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="270.0" cy="195.0" r="3.6" fill="#d97706" /><circle cx="337.3" cy="177.4" r="3.6" fill="#d97706" /><path d="M 646.0 195.0 C 610.0 183.0, 614.8 189.9, 578.8 177.9" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="650.0" cy="195.0" r="3.6" fill="#c026d3" /><circle cx="582.7" cy="177.4" r="3.6" fill="#c026d3" /><path d="M 274.0 270.0 C 329.0 270.0, 303.5 266.5, 350.8 244.8" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="270.0" cy="270.0" r="3.6" fill="#0d9488" /><circle cx="347.2" cy="246.5" r="3.6" fill="#0d9488" /><path d="M 646.0 270.0 C 591.0 270.0, 616.5 266.5, 569.2 244.8" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="650.0" cy="270.0" r="3.6" fill="#2563eb" /><circle cx="572.8" cy="246.5" r="3.6" fill="#2563eb" /><path d="M 274.0 344.0 C 329.0 344.0, 367.0 339.7, 395.1 296.0" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="270.0" cy="344.0" r="3.6" fill="#7c3aed" /><circle cx="393.0" cy="299.3" r="3.6" fill="#7c3aed" /><path d="M 646.0 344.0 C 591.0 344.0, 553.0 339.7, 524.9 296.0" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="650.0" cy="344.0" r="3.6" fill="#16a34a" /><circle cx="527.0" cy="299.3" r="3.6" fill="#16a34a" /><path d="M 460.0 374.0 C 446.0 356.5, 474.0 340.5, 460.0 323.0" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="4.5 4.5" stroke-linecap="round" /><circle cx="460.0" cy="378.0" r="3.6" fill="#65a30d" /><circle cx="460.0" cy="319.0" r="3.6" fill="#65a30d" />
+  <g filter="url(#ws)">
+    <path d="M 402.09 96.80 A 114 114 0 0 1 455.62 81.08 L 457.16 121.05 A 74 74 0 0 0 422.41 131.26 Z" fill="#1b1f27" stroke="#0284c7" stroke-width="3.2" stroke-linejoin="round" /><path d="M 464.38 81.08 A 114 114 0 0 1 517.91 96.80 L 497.59 131.26 A 74 74 0 0 0 462.84 121.05 Z" fill="#1b1f27" stroke="#ea580c" stroke-width="3.2" stroke-linejoin="round" /><path d="M 358.20 143.70 A 114 114 0 0 1 394.73 101.53 L 417.63 134.33 A 74 74 0 0 0 393.92 161.70 Z" fill="#1b1f27" stroke="#475569" stroke-width="3.2" stroke-linejoin="round" /><path d="M 525.27 101.53 A 114 114 0 0 1 561.80 143.70 L 526.08 161.70 A 74 74 0 0 0 502.37 134.33 Z" fill="#1b1f27" stroke="#dc2626" stroke-width="3.2" stroke-linejoin="round" /><path d="M 346.62 206.88 A 114 114 0 0 1 354.56 151.66 L 391.56 166.87 A 74 74 0 0 0 386.40 202.71 Z" fill="#1b1f27" stroke="#d97706" stroke-width="3.2" stroke-linejoin="round" /><path d="M 565.44 151.66 A 114 114 0 0 1 573.38 206.88 L 533.60 202.71 A 74 74 0 0 0 528.44 166.87 Z" fill="#1b1f27" stroke="#c026d3" stroke-width="3.2" stroke-linejoin="round" /><path d="M 371.04 266.29 A 114 114 0 0 1 347.87 215.54 L 387.21 208.33 A 74 74 0 0 0 402.26 241.28 Z" fill="#1b1f27" stroke="#0d9488" stroke-width="3.2" stroke-linejoin="round" /><path d="M 572.13 215.54 A 114 114 0 0 1 548.96 266.29 L 517.74 241.28 A 74 74 0 0 0 532.79 208.33 Z" fill="#1b1f27" stroke="#2563eb" stroke-width="3.2" stroke-linejoin="round" /><path d="M 423.71 303.07 A 114 114 0 0 1 376.77 272.91 L 405.98 245.57 A 74 74 0 0 0 436.44 265.15 Z" fill="#1b1f27" stroke="#7c3aed" stroke-width="3.2" stroke-linejoin="round" /><path d="M 543.23 272.91 A 114 114 0 0 1 496.29 303.07 L 483.56 265.15 A 74 74 0 0 0 514.02 245.57 Z" fill="#1b1f27" stroke="#16a34a" stroke-width="3.2" stroke-linejoin="round" /><path d="M 487.89 305.53 A 114 114 0 0 1 432.11 305.53 L 441.89 266.75 A 74 74 0 0 0 478.11 266.75 Z" fill="#1b1f27" stroke="#65a30d" stroke-width="3.2" stroke-linejoin="round" />
+    <circle cx="460" cy="195" r="64" fill="#141820" stroke="#30363d" stroke-width="1.8" />
+  </g>
+  <g transform="translate(417.40, 152.40) scale(3.55)">
+    <path fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd" d="M12 1.27a11 11 0 00-3.48 21.46c.55.09.73-.24.73-.53v-1.85c-3.03.66-3.67-1.45-3.67-1.45-.55-1.29-1.28-1.65-1.28-1.65-.92-.65.1-.65.1-.65 1.1 0 1.73 1.1 1.73 1.1.92 1.65 2.57 1.2 3.21.92a2 2 0 01.64-1.47c-2.47-.27-5.04-1.19-5.04-5.5 0-1.1.46-2.1 1.2-2.84a3.76 3.76 0 010-2.93s.91-.28 3.11 1.1c1.8-.49 3.7-.49 5.5 0 2.1-1.38 3.02-1.1 3.02-1.1a3.76 3.76 0 010 2.93c.83.74 1.2 1.74 1.2 2.94 0 4.21-2.57 5.13-5.04 5.4.45.37.82.92.82 2.02v3.03c0 .27.1.64.73.53A11 11 0 0012 1.27" />
+  </g>
+  
+  <g filter="url(#ps)">
+    <rect x="24" y="22.0" width="236" height="48" rx="24" fill="#0284c7" />
+    <rect x="27" y="25.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="236" cy="46" r="19" fill="#ffffff" />
+    <circle cx="236" cy="46" r="16" fill="none" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="236" y="51.5" text-anchor="middle" fill="#0284c7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">1</text>
+    <text x="119.0" y="51.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">DocuSpace AI</text>
+  </g>
+  <g filter="url(#ps)">
+    <rect x="660" y="22.0" width="236" height="48" rx="24" fill="#ea580c" />
+    <rect x="663" y="25.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="684" cy="46" r="19" fill="#ffffff" />
+    <circle cx="684" cy="46" r="16" fill="none" stroke="#ea580c" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="684" y="51.5" text-anchor="middle" fill="#ea580c" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">2</text>
+    <text x="801.0" y="51.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">TransFlow Studio</text>
+  </g>
+  <g filter="url(#ps)">
+    <rect x="24" y="96.0" width="236" height="48" rx="24" fill="#475569" />
+    <rect x="27" y="99.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="236" cy="120" r="19" fill="#ffffff" />
+    <circle cx="236" cy="120" r="16" fill="none" stroke="#475569" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="236" y="125.5" text-anchor="middle" fill="#475569" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">3</text>
+    <text x="119.0" y="125.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">Nova AI Voice</text>
+  </g>
+  <g filter="url(#ps)">
+    <rect x="660" y="96.0" width="236" height="48" rx="24" fill="#dc2626" />
+    <rect x="663" y="99.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="684" cy="120" r="19" fill="#ffffff" />
+    <circle cx="684" cy="120" r="16" fill="none" stroke="#dc2626" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="684" y="125.5" text-anchor="middle" fill="#dc2626" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">4</text>
+    <text x="801.0" y="125.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">Detection CV</text>
+  </g>
+  <g filter="url(#ps)">
+    <rect x="24" y="171.0" width="236" height="48" rx="24" fill="#d97706" />
+    <rect x="27" y="174.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="236" cy="195" r="19" fill="#ffffff" />
+    <circle cx="236" cy="195" r="16" fill="none" stroke="#d97706" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="236" y="200.5" text-anchor="middle" fill="#d97706" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">5</text>
+    <text x="119.0" y="200.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">Gemma 4 TPU</text>
+  </g>
+  <g filter="url(#ps)">
+    <rect x="660" y="171.0" width="236" height="48" rx="24" fill="#c026d3" />
+    <rect x="663" y="174.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="684" cy="195" r="19" fill="#ffffff" />
+    <circle cx="684" cy="195" r="16" fill="none" stroke="#c026d3" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="684" y="200.5" text-anchor="middle" fill="#c026d3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">6</text>
+    <text x="801.0" y="200.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">Rekor OS</text>
+  </g>
+  <g filter="url(#ps)">
+    <rect x="24" y="246.0" width="236" height="48" rx="24" fill="#0d9488" />
+    <rect x="27" y="249.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="236" cy="270" r="19" fill="#ffffff" />
+    <circle cx="236" cy="270" r="16" fill="none" stroke="#0d9488" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="236" y="275.5" text-anchor="middle" fill="#0d9488" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">7</text>
+    <text x="119.0" y="275.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">Shopmate AI</text>
+  </g>
+  <g filter="url(#ps)">
+    <rect x="660" y="246.0" width="236" height="48" rx="24" fill="#2563eb" />
+    <rect x="663" y="249.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="684" cy="270" r="19" fill="#ffffff" />
+    <circle cx="684" cy="270" r="16" fill="none" stroke="#2563eb" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="684" y="275.5" text-anchor="middle" fill="#2563eb" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">8</text>
+    <text x="801.0" y="275.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">Sarthi AI</text>
+  </g>
+  <g filter="url(#ps)">
+    <rect x="24" y="320.0" width="236" height="48" rx="24" fill="#7c3aed" />
+    <rect x="27" y="323.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="236" cy="344" r="19" fill="#ffffff" />
+    <circle cx="236" cy="344" r="16" fill="none" stroke="#7c3aed" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="236" y="349.5" text-anchor="middle" fill="#7c3aed" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">9</text>
+    <text x="119.0" y="349.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">CargamezVision</text>
+  </g>
+  <g filter="url(#ps)">
+    <rect x="660" y="320.0" width="236" height="48" rx="24" fill="#16a34a" />
+    <rect x="663" y="323.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="684" cy="344" r="19" fill="#ffffff" />
+    <circle cx="684" cy="344" r="16" fill="none" stroke="#16a34a" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="684" y="349.5" text-anchor="middle" fill="#16a34a" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800">10</text>
+    <text x="801.0" y="349.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">LogiFlow</text>
+  </g>
+  <g filter="url(#ps)">
+    <rect x="342.0" y="388.0" width="236" height="48" rx="24" fill="#65a30d" />
+    <rect x="345.0" y="391.0" width="230" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.3" />
+    <circle cx="366.0" cy="412" r="19" fill="#ffffff" />
+    <circle cx="366.0" cy="412" r="16" fill="none" stroke="#65a30d" stroke-opacity="0.35" stroke-width="1.2" />
+    <text x="366.0" y="417.5" text-anchor="middle" fill="#65a30d" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">11</text>
+    <text x="483.0" y="417.0" text-anchor="middle" fill="#ffffff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">Zoo Explorer AI</text>
+  </g>
+</svg>
