@@ -9,8 +9,8 @@
       <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000000" flood-opacity="0.5" />
     </filter>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#222831" />
-      <stop offset="100%" stop-color="#13171e" />
+      <stop offset="0%" stop-color="#111318" />
+      <stop offset="100%" stop-color="#050608" />
     </linearGradient>
   </defs>
   <g class="card">
