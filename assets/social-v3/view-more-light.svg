@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 54" width="256" height="54" role="img" aria-label="Click to view more">
+  <style>
+    .btn { transition: transform 0.22s ease; transform-origin: 128px 27px; }
+    svg:hover .btn { transform: scale(1.03); }
+    svg:hover .rim { stroke-opacity: 1; stroke-width: 2; }
+  </style>
+  <defs>
+    <filter id="sh" x="-12%" y="-25%" width="124%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4.5" flood-color="#000000" flood-opacity="0.14" />
+    </filter>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </linearGradient>
+  </defs>
+  <g class="btn" filter="url(#sh)">
+    <rect class="rim" x="6" y="6" width="244" height="42" rx="21" fill="url(#bg)" stroke="#0284c7" stroke-opacity="0.72" stroke-width="1.5" />
+    <text x="118" y="31.8" text-anchor="middle" fill="#0f172a" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.3">Click to view more</text>
+    <path d="M 192 27 L 204 27 M 199.5 22.5 L 204 27 L 199.5 31.5" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -111,6 +111,18 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
   </tr>
 </table>
 
+<br />
+
+<p align="center">
+  <a href="https://github.com/dipzz0?tab=repositories" title="View all repositories on GitHub">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-v3/view-more-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/social-v3/view-more-light.svg" />
+      <img src="./assets/social-v3/view-more-dark.svg" alt="Click to view more" width="236" />
+    </picture>
+  </a>
+</p>
+
 ---
 
 ### 🌐 Explore More & Connect
