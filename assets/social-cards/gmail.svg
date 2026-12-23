@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 140" width="116" height="140" role="img" aria-label="Gmail">
+  <style>
+    .card { transition: transform 0.25s ease; transform-origin: 58px 50px; }
+    svg:hover .card { transform: scale(1.06); }
+    svg:hover .ring { stroke-opacity: 1; stroke-width: 2.6; }
+  </style>
+  <defs>
+    <filter id="sh" x="-22%" y="-22%" width="144%" height="144%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222831" />
+      <stop offset="100%" stop-color="#13171e" />
+    </linearGradient>
+  </defs>
+  <g class="card">
+    <circle cx="58" cy="50" r="46" fill="none" stroke="#ea4335" stroke-width="1.2" stroke-opacity="0.22">
+      <animate attributeName="stroke-opacity" values="0.16;0.52;0.16" dur="3.2s" begin="1.2s" repeatCount="indefinite" />
+    </circle>
+    <circle class="ring" cx="58" cy="50" r="43" fill="url(#bg)" stroke="#ef4444" stroke-opacity="0.72" stroke-width="2" filter="url(#sh)" />
+    <g transform="translate(37, 34) scale(1.75)">
+      <path fill="#4285F4" d="M1.636 18h3.818V8.727L0 4.636v11.728C0 17.27 0.733 18 1.636 18z" />
+      <path fill="#34A853" d="M18.545 18h3.819C23.267 18 24 17.27 24 16.364V4.636l-5.455 4.091z" />
+      <path fill="#FBBC04" d="M18.545 2.727v6L24 4.636V2.455c0-2.023-2.309-3.177-3.927-1.964z" />
+      <path fill="#EA4335" d="M5.455 8.727v-6L12 7.636l6.545-4.909v6L12 13.636z" />
+      <path fill="#C5221F" d="M0 2.455v2.181l5.455 4.091v-6L3.927 0.491C2.309-0.722 0 0.432 0 2.455z" />
+    </g>
+  </g>
+  <text x="58" y="122" text-anchor="middle" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.2">Gmail</text>
+</svg>
