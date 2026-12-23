@@ -48,7 +48,7 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
   <tr>
     <td width="290" align="center" valign="middle">
       <a href="https://github.com/dipzz0/DocuSpace-AI" title="Open DocuSpace-AI repository">
-        <img src="./assets/projects/docuspace-ai.jpg" alt="DocuSpace AI" width="270" />
+        <img src="./assets/projects/docuspace-ai-card.jpg" alt="DocuSpace AI" width="270" />
       </a>
     </td>
     <td valign="top">
