@@ -109,22 +109,6 @@ Over time, I’ve built my foundation across both **Software Engineering** and m
       </p>
     </td>
   </tr>
-  <tr>
-    <td width="290" align="center" valign="middle">
-      <a href="https://github.com/dipzz0/Zoo-Explorer-AI" title="Open Zoo-Explorer-AI repository">
-        <img src="./assets/projects/zoo-explorer-ai.jpg" alt="Zoo Explorer AI" width="270" />
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/dipzz0/Zoo-Explorer-AI">
-        <strong>Zoo Explorer AI | Discover Wildlife with AI</strong>
-      </a>
-      <br /><br />
-      <p align="justify">
-        <strong>Zoo-Explorer-AI</strong> is an AI-powered wildlife discovery web and Android platform designed to transform traditional zoo visits into engaging digital explorations. Visitors can point their camera at animals, trees, or flowers to instantly identify species using Google Gemini 2.5 Flash vision, listen to hands-free audio guides powered by Web Speech API, explore interactive zoo maps, book visitor tickets, and save their personal wildlife scan history.
-      </p>
-    </td>
-  </tr>
 </table>
 
 ---
