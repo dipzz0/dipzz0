@@ -25,5 +25,5 @@
       <path d="M9.5 15h29M9.5 33h29" stroke="#7dd3fc" stroke-opacity="0.85" stroke-width="1.8" />
     </g>
   </g>
-  <text x="58" y="122" text-anchor="middle" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.2">Portfolio</text>
+  <text x="58" y="122" text-anchor="middle" fill="#7d8590" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.2">Portfolio</text>
 </svg>
