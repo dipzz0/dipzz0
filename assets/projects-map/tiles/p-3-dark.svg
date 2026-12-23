@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 58" width="358" height="58" role="img" aria-label="3. Nova AI Voice">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 56" width="384" height="56" role="img" aria-label="3. Nova AI Voice">
   <defs>
     <filter id="ps" x="-8%" y="-20%" width="116%" height="145%">
-      <feDropShadow dx="0" dy="1.8" stdDeviation="2" flood-color="#000000" flood-opacity="0.20" />
+      <feDropShadow dx="0" dy="1.2" stdDeviation="1.4" flood-color="#000000" flood-opacity="0.18" />
     </filter>
   </defs>
-  <circle cx="420.0" cy="102.0" r="134.0" fill="none" stroke="#475569" stroke-width="1.4" stroke-dasharray="4 4" />
-  <path d="M 254.0 24.0 L 272.6 24.0 L 272.6 29.0 L 291.1 29.0" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" />
-  <circle cx="307.6" cy="29.0" r="10.5" fill="#94a3b8" />
-  <circle cx="307.6" cy="29.0" r="6.9" fill="#0d1117" />
+  <circle cx="450.0" cy="98.8" r="148.0" fill="none" stroke="#475569" stroke-width="1.6" />
+  <path d="M 248.5 26.0 L 273.4 26.0 L 273.4 36.2 L 298.4 36.2" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" />
+  <circle cx="315.9" cy="36.2" r="10.5" fill="#94a3b8" />
+  <circle cx="315.9" cy="36.2" r="6.9" fill="#0d1117" />
   <g filter="url(#ps)">
-    <rect x="28" y="3.0" width="212" height="42" rx="21" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
-    <rect x="30.8" y="5.8" width="206.4" height="36.4" rx="18.2" fill="none" stroke="#94a3b8" stroke-width="1.9" />
-    <circle cx="223" cy="24" r="23" fill="#94a3b8" />
-    <circle cx="223" cy="24" r="18.0" fill="#0d1117" />
-    <text x="223" y="29.5" text-anchor="middle" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="800">3</text>
-    <text x="121.0" y="28.6" text-anchor="middle" fill="#f1f5f9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="700" letter-spacing="0.15">Nova AI Voice</text>
+    <rect x="22" y="6.0" width="212" height="40" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
+    <rect x="24.8" y="8.8" width="206.4" height="34.4" rx="17.2" fill="none" stroke="#94a3b8" stroke-width="1.9" />
+    <circle cx="217" cy="26" r="21.5" fill="#94a3b8" />
+    <circle cx="217" cy="26" r="16.7" fill="#0d1117" />
+    <text x="217" y="31.2" text-anchor="middle" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">3</text>
+    <text x="115.0" y="30.5" text-anchor="middle" fill="#f1f5f9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="700" letter-spacing="0.15">Nova AI Voice</text>
   </g>
 </svg>
